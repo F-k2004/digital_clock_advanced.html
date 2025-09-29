@@ -9,7 +9,7 @@
     body {
       margin: 0;
       display: flex;
-    lex-direction: column;
+    flex-direction: column;
       justify-content: center;
       align-items: center;
       height: 100vh;
